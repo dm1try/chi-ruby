@@ -1,6 +1,6 @@
 ---
 name: ruby
-version: 0.1.2
+version: 0.1.3
 scope: system
 description: "An RSpec run with no examples at all (`0 examples, 0 failures`) steers a hint into the turn: check the path, the filter (-e/--tag) or the .rspec --pattern"
 trust_level: reviewed
